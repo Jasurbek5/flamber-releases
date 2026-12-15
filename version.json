@@ -9,17 +9,17 @@
   },
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/Jasurbek5/flamber-releases/releases/download/v5.8.7/Flamber-v5.8.7-arm64-v8a.apk",
+      "url": "https://github.com/Jasurbek5/flamber-releases/releases/download/v5.8.8/Flamber-v5.8.8-arm64-v8a.apk",
       "sizeBytes": 13610820,
       "sha256": "C746C426B0BFAB658DE22785BB27AAC66C8105FC10C130F00BEB437DE6FE6001"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/Jasurbek5/flamber-releases/releases/download/v5.8.7/Flamber-v5.8.7-armeabi-v7a.apk",
+      "url": "https://github.com/Jasurbek5/flamber-releases/releases/download/v5.8.8/Flamber-v5.8.8-armeabi-v7a.apk",
       "sizeBytes": 13263998,
       "sha256": "90A12982FA1DF6ECC2858AFB18242BC0EFB9373150B40E2672F4D338D133C7FC"
     },
     "x86_64": {
-      "url": "https://github.com/Jasurbek5/flamber-releases/releases/download/v5.8.7/Flamber-v5.8.7-x86_64.apk",
+      "url": "https://github.com/Jasurbek5/flamber-releases/releases/download/v5.8.8/Flamber-v5.8.8-x86_64.apk",
       "sizeBytes": 13847305,
       "sha256": "2B7A03BD0973E70B26021EF15496B9DA0DDDF4D8698F177CF1DDAED575B81C30"
     }
