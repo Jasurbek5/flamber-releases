@@ -1,6 +1,6 @@
 {
-  "version": "5.8.7",
-  "buildNumber": 2,
+  "version": "5.8.8",
+  "buildNumber": 3,
   "minRequiredBuild": 1,
   "changelog": {
     "uz": "• Masofaviy yangilanish qo'shildi\n• Xatoliklar tuzatildi",
@@ -10,18 +10,18 @@
   "apks": {
     "arm64-v8a": {
       "url": "https://github.com/Jasurbek5/flamber-releases/releases/download/v5.8.7/Flamber-v5.8.7-arm64-v8a.apk",
-      "sizeBytes": 13610840,
-      "sha256": "44B9C86AC806434439D47C1D55876C488DE0A0A54B86460321B9A5E3DA47FFDC"
+      "sizeBytes": 13610820,
+      "sha256": "C746C426B0BFAB658DE22785BB27AAC66C8105FC10C130F00BEB437DE6FE6001"
     },
     "armeabi-v7a": {
       "url": "https://github.com/Jasurbek5/flamber-releases/releases/download/v5.8.7/Flamber-v5.8.7-armeabi-v7a.apk",
-      "sizeBytes": 13267358,
-      "sha256": "3A1C5EA4CC95EF7675DFD751A3599653A5247BAE79D3FCA32FB121732501EF7D"
+      "sizeBytes": 13263998,
+      "sha256": "90A12982FA1DF6ECC2858AFB18242BC0EFB9373150B40E2672F4D338D133C7FC"
     },
     "x86_64": {
       "url": "https://github.com/Jasurbek5/flamber-releases/releases/download/v5.8.7/Flamber-v5.8.7-x86_64.apk",
-      "sizeBytes": 13848341,
-      "sha256": "E78D107BD4F82A43A829E85A1BA010AE58DB080208E3B0BDFB261AB1172931EF"
+      "sizeBytes": 13847305,
+      "sha256": "2B7A03BD0973E70B26021EF15496B9DA0DDDF4D8698F177CF1DDAED575B81C30"
     }
   }
 }
